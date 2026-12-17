@@ -371,6 +371,8 @@ _parse_double(struct fjson_context *ctx, const char *buf, size_t buf_len)
 		return;
 	}
 
+	// TODO just parse the value in the above loop
+
 	char *end;
 	double value = strtod(&buf[start], &end);
 
