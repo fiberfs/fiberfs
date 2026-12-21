@@ -32,6 +32,8 @@ After FiberFS is up and running, you can view the internal logs with:
 ./fiberfs_log [mount_point]
 ```
 
+FiberFS writes detailed logs into an externally viewable shared memory ring buffer.
+
 And to import existing S3 files into FiberFS:
 
 ```
